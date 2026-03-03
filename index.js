@@ -33,7 +33,7 @@ app.get('/', (req, res) => {
 });
 
 // 할일 라우터
-app.use('/api/todos', todosRouter);
+app.use('/todos', todosRouter);
 
 // 서버 시작
 app.listen(PORT, () => {
